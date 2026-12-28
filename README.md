@@ -34,7 +34,7 @@
 
 <table width="100%">
 <tr>
-<td width="25%" align="center"><strong>4</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>9</strong><br /><sub>Repositories</sub></td>
 <td width="25%" align="center"><strong>2</strong><br /><sub>Stars</sub></td>
 <td width="25%" align="center"><strong>77</strong><br /><sub>Contributions</sub></td>
 <td width="25%" align="center"><strong>0</strong><br /><sub>Followers</sub></td>
