@@ -43,7 +43,7 @@
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=im-vikinesh&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F179827427%3Fu%3D04421b3b053346bb70c1960fa78c0b300d80ee24%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <source media="(prefers-color-scheme: light)" srcset="https:///api/section/stats?username=im-vikinesh&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F179827427%3Fu%3D04421b3b053346bb70c1960fa78c0b300d80ee24%26v%3D4&v=recruiter-stats-1&mode=light" />
   <img src="https://www.gitskins.com/api/section/stats?username=im-vikinesh&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F179827427%3Fu%3D04421b3b053346bb70c1960fa78c0b300d80ee24%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="S.Vikinesh GitHub proof metrics" />
 </picture>
 </p>
